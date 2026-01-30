@@ -1,0 +1,58 @@
+{
+    "pages": [
+        {
+            "path": "pages/index/index",
+            "style": {
+                "navigationBarTitleText": "账户管理",
+                "enablePullDownRefresh": true
+            }
+        },
+        {
+            "path": "pages/transaction/transaction",
+            "style": {
+                "navigationBarTitleText": "交易记录"
+            }
+        },
+        {
+            "path": "pages/add-account/add-account",
+            "style": {
+                "navigationBarTitleText": "添加账户"
+            }
+        },
+        {
+            "path": "pages/add-transaction/add-transaction",
+            "style": {
+                "navigationBarTitleText": "添加交易"
+            }
+        },
+        {
+            "path": "pages/test-input/test-input",
+            "style": {
+                "navigationBarTitleText": "测试输入框"
+            }
+        }
+    ],
+    "globalStyle": {
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "银行卡管理",
+        "navigationBarBackgroundColor": "#F8F8F8",
+        "backgroundColor": "#F8F8F8"
+    },
+    "tabBar": {
+        "color": "#7A7E83",
+        "selectedColor": "#3cc51f",
+        "borderStyle": "black",
+        "backgroundColor": "#ffffff",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "text": "账户"
+            },
+            {
+                "pagePath": "pages/transaction/transaction",
+                "text": "交易"
+            }
+        ]
+    }
+}
+

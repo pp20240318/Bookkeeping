@@ -1,0 +1,13 @@
+{
+    "name": "bookkeeping",
+    "version": "1.0.0",
+    "description": "银行卡余额管理应用",
+    "main": "main.js",
+    "scripts": {},
+    "dependencies": {},
+    "devDependencies": {},
+    "uni-app": {
+        "scripts": {}
+    }
+}
+

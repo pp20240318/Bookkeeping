@@ -1,0 +1,22 @@
+# HBuilder X
+unpackage/
+.DS_Store
+
+# Node
+node_modules/
+package-lock.json
+
+# 数据库文件
+*.db
+*.db-shm
+*.db-wal
+
+# 日志
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
